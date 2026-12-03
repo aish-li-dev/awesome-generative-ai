@@ -30,6 +30,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 
 ### Chatbots
 
+- [AIsh.li](https://aish.li) - Build and embed custom AI chat widgets and JSON Schema conversational forms with two HTML tags.
 - [PageLines](https://www.pagelines.com) - AI Chat Agents to Enhance Websites 
 - [Llama AI: Essay Writer-Typer](https://apps.apple.com/us/app/llama-ai-essay-writer-typer/id1669558411?ct=awesomegenerativeai&pt=94765902) - An AI-powered assistant app for writing essays on iPhone.
 - [Netwrck.com](https://netwrck.com/) - Netwrck.com lets you chat with AI and create AI Characters.
